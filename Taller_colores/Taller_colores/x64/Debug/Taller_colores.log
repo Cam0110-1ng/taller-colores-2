@@ -1,0 +1,92 @@
+﻿  Source.cpp
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,56): warning C4244: 'argumento': conversión de 'double' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,56): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,56): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,56): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,56): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,41): warning C4244: 'argumento': conversión de 'double' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,41): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,41): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,41): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,41): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,26): warning C4244: 'argumento': conversión de 'double' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,26): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,26): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,26): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(37,26): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,51): warning C4244: 'argumento': conversión de 'double' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,51): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,51): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,51): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,51): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,48): warning C4244: 'argumento': conversión de 'double' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,48): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,48): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,48): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,48): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,45): warning C4244: 'argumento': conversión de 'double' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,45): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,45): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,45): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(104,45): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(123,20): warning C4244: '=': conversión de 'double' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(123,20): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(123,20): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(123,20): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(123,20): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244: '=': conversión de 'const _Ty' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:             _Ty=double
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:         and
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(174,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244: '=': conversión de 'const _Ty' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:             _Ty=double
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:         and
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(175,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244: '=': conversión de 'const _Ty' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:             _Ty=double
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:         and
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(176,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(191,40): warning C4244: '=': conversión de 'double' a 'uchar'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244: '=': conversión de 'const _Ty' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:             _Ty=double
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:         and
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(226,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244: '=': conversión de 'const _Ty' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:             _Ty=double
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:         and
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(227,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244: '=': conversión de 'const _Ty' a '_Tp'; posible pérdida de datos
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:         with
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:             _Ty=double
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:         ]
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:         and
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:         [
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:             _Tp=uchar
+C:\Users\57300\Desktop\Pro Image\Taller_colores\Source.cpp(228,23): warning C4244:         ]
+  Taller_colores.vcxproj -> C:\Users\57300\Desktop\Pro Image\Taller_colores\x64\Debug\Taller_colores.exe
